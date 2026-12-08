@@ -24,7 +24,7 @@ The application retrieves programming submissions, preprocesses source files, ca
 
 - Statistics: Analyse the distribution of maximum similarity scores, including mean, median and upper quartile.
 - Clustering: Group related submissions based on a configurable similarity threshold, allowing supervisors to investigate multiple similar submissions together.
-- Code review: Compare source code side by side, inspect differences and make informed plagiarism decisions.
+- Code review: Compare source code side by side, inspect differences. Lectures can here decide if an individual submission as plagismed or not, patch decision is also supported.
 
 ![Interactive Code Comparison](docs/images/code_comp.png)
 

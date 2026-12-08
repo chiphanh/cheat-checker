@@ -6,3 +6,6 @@
 **/.next/
 *.sql
 connector/listener/pairs.csv
+**/id_rsa
+**/id_ed25519
+.env
