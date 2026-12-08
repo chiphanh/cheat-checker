@@ -11,8 +11,8 @@ A full-stack application that processes programming submissions, analyses code s
 - **Backend:** Python, Django, REST APIs
 - **Data processing:** Pandas, Dolos
 - **Database:** PostgreSQL, Flyway
-- **Frontend:** Next.js, React, TypeScript, Mantine
-- **Infrastructure:** Docker, Docker Compose
+- **Frontend:** Next.js, React, TypeScript
+- **Infrastructure:** Docker
 
 ## Data Pipeline
 
